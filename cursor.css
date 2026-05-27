@@ -1,0 +1,31 @@
+/*4 this is the fourth one*/
+{
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+}
+ #main{
+  height: 100%;
+  width: 100%;
+  background-color: darkmagenta;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .cursor{
+  height: 20px;
+  width: 20px;
+  mix-blend-mode: difference;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  transition: 1s;
+ }
+ h1{
+  color: white;
+  font-size: 50px;
+  text-align: center;
+ }
